@@ -9,13 +9,17 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        Button("Run vector add") {
+            MetalRunner().runVectorAdd()
         }
-        .padding()
+        
+        Button("Run Reduce (8)") {
+            MetalRunner().runReduce8()
+        }
+        
+        Button("Run Reduce Partials") {
+            MetalRunner().runReduceSumPartials()
+        }
     }
 }
 
